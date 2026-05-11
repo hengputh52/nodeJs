@@ -1,4 +1,3 @@
-import {eventLoop} from './src/event.js'
+import { filePath } from "./src/path_module.js";
 
-const event = eventLoop()
-//console.log(eventLoop())
+
